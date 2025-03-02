@@ -42,7 +42,7 @@ Large size project - duration 350 hrs
 **Pre-requisites**: JavaScript/TypeScript, REST-API, React  
 
 ## Synopsis  
-This project aims to develop a **web-based administration interface** for **istSOS**, making it easier to manage and monitor SensorThings API components. The interface will provide a user-friendly way to **register new sensors, set metadata**, and **monitor sensor metrics** such as received data, transmission delays, and overall system health.  
+This project aims to develop a **web-based administration interface** for **istSOS**, making it easier to manage and monitor SensorThings API components. The interface will provide a user-friendly way to **register**, for example, **new Sensors and Things, set metadata**, and **monitor sensor metrics** such as received data, transmission delays, and overall system health.  
 
 ### Benefits to the Community  
 - **Simplified Sensor Management**: Users will be able to register, update, and manage SensorThings API components through an intuitive web interface.  
@@ -65,4 +65,34 @@ Currently, managing istSOS SensorThings API components requires manual API inter
 
 
 ## Ideas 3: [small] istSOS setup configuration wizard
-Duration - 90 hrs
+Small size project - duration 90 hrs
+
+**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata)  
+**Difficulty**: Moderate  
+**Pre-requisites**: JavaScript/TypeScript, REST-API, React  
+
+
+# istSOS Setup Configuration Wizard
+
+### Synopsis  
+This project aims to develop a **setup configuration wizard** with a **graphical user interface (GUI)** to simplify the deployment of **istSOS4** in a Docker environment. The wizard will guide users through the configuration process, generating a valid **Docker environment file** (`.env`) to set up the containerized application efficiently.  
+
+### Benefits to the Community  
+- **User-Friendly Deployment**: Reduces the complexity of setting up istSOS4 by providing an interactive step-by-step configuration process.  
+- **Error Reduction**: Ensures that all required settings are properly defined, minimizing misconfigurations and deployment issues.  
+- **Streamlined Docker Integration**: Automates the generation of the `.env` file, making istSOS4 setup more accessible to non-expert users.  
+
+### Deliverables  
+- A **web-based or desktop GUI wizard** for configuring istSOS4 settings.  
+- Automatic **validation and generation** of the `.env` file for Docker deployment.  
+- Support for **common configuration options**, including database settings, API endpoints, and logging preferences.  
+- Comprehensive **documentation and tutorials** to assist users in deploying istSOS4.  
+
+### Ideal Candidate  
+- Experience with **Python/Flask, JavaScript/React/Vue.js**, or **Electron.js**, **streamlit** or **Tkinter** for UI development.  
+- Familiarity with **Docker, environment variables, and containerized applications**.  
+- Interest in **automation, environmental monitoring, and open-source GIS solutions**.  
+
+### Why This Matters?  
+Setting up istSOS4 in a **Docker-based environment** can be challenging, especially for new users. This project will simplify the process, making istSOS4 more accessible to researchers, engineers, and developers, ultimately improving adoption and usability.
+
