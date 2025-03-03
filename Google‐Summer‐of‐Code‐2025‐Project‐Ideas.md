@@ -7,7 +7,7 @@ istSOS tutorial: https://istsos.org/foss4g-asia/tutorial/tutorial_index/
 ## Ideas 1: Grafana Data Source Plugin for istSOS4
 Large size project - duration 350 hrs
 
-**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata)  
+**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)
 **Difficulty**: Moderate  
 **Pre-requisites**: JavaScript/TypeScript, REST-API, React  
 
