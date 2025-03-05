@@ -7,7 +7,7 @@ istSOS tutorial: https://istsos.org/foss4g-asia/tutorial/tutorial_index/
 ## Ideas 1: Grafana Data Source Plugin for istSOS4
 Large size project - duration 350 hrs
 
-**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)  
+**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Daniele Strigaro](https://wiki.osgeo.org/wiki/Daniele_Strigaro), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)  
 **Difficulty**: Moderate  
 **Pre-requisites**: JavaScript/TypeScript, REST-API, React  
 
@@ -37,7 +37,7 @@ istSOS is a well-established open-source **Sensor Observation Service (SOS)**, a
 # Ideas 2: Web Administration Interface for istSOS
 Large size project - duration 350 hrs
 
-**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)   
+**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Daniele Strigaro](https://wiki.osgeo.org/wiki/Daniele_Strigaro), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)   
 **Difficulty**: Moderate  
 **Pre-requisites**: JavaScript/TypeScript, REST-API, React  
 
@@ -67,7 +67,7 @@ Currently, managing istSOS SensorThings API components requires manual API inter
 ## Ideas 3: [small] istSOS setup configuration wizard
 Small size project - duration 90 hrs
 
-**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)  
+**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Daniele Strigaro](https://wiki.osgeo.org/wiki/Daniele_Strigaro), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)  
 **Difficulty**: Moderate  
 **Pre-requisites**: JavaScript/TypeScript, REST-API, React  
 
