@@ -6,7 +6,7 @@ istSOS tutorial: https://istsos.org/foss4g-asia/tutorial/tutorial_index/
 
 ---------------
 
-## Ideas 2026-D: istSOS metadata conncetor for Data Spaces and STAC
+## Ideas 1: istSOS metadata conncetor for Data Spaces and STAC
 Large size project - duration 350 hrs
  
 **Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Daniele Strigaro](https://wiki.osgeo.org/wiki/Daniele_Strigaro), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)  
