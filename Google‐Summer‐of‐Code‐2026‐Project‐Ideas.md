@@ -4,6 +4,55 @@ We are floating the project ideas for [istSOS](https://github.com/istSOS/istSOS4
 Project sizes are: 90 hour (small); 175 hour (medium); 350 hour (large).
 istSOS tutorial: https://istsos.org/foss4g-asia/tutorial/tutorial_index/
 
+---------------
+
+## Ideas 2026-D: istSOS metadata conncetor for Data Spaces and STAC
+Large size project - duration 350 hrs
+
+**Mentor**: [Massimiliano Cannata](https://wiki.osgeo.org/wiki/Massimiliano_Cannata), [Daniele Strigaro](https://wiki.osgeo.org/wiki/Daniele_Strigaro), [Claudio Primerano](https://www.supsi.ch/claudio-primerano)  
+**Difficulty**: Moderate
+**Pre-requisites**: JavaScript/TypeScript, REST-API, React 
+
+### Synopsis
+This project aims to develop a metadata-only connector for istSOS4things, enabling resources exposed through the OGC SensorThings API to be discovered within Data Space catalogs and STAC-based spatio-temporal catalogs.
+The connector will harvest metadata from SensorThings entities (e.g. Things, Datastreams, ObservedProperties, Locations) and transform them into standardized, machine-readable metadata formats such as DCAT / DCAT-AP and STAC (taking also insights from previous GSoC projects).
+It provides a foundational building block for integrating IoT and environmental sensor platforms into emerging data space ecosystems.
+
+### Benefits to the Community
+
+* **Improved Discoverability**: Sensor data managed by istSOS4things becomes discoverable through Data Space and STAC catalogs.
+* **Standards-Based Interoperability**: Adoption of open standards (OGC SensorThings, DCAT, STAC) facilitates integration with geospatial, environmental, and climate services.
+* **Foundation for Data Spaces**: The connector establishes the discovery layer required for future data space services such as controlled access and contract negotiation.
+* **Reuse Beyond istSOS**: The approach and implementation can be adapted to other SensorThings-compliant platforms.
+
+### Deliverables
+
+* A working metadata connector for istSOS4things.
+* Automated harvesting of SensorThings metadata (Things, Datastreams, ObservedProperties, Locations).
+* Mapping of SensorThings entities to:
+* DCAT / DCAT-AP–compatible metadata for Data Spaces
+* STAC Collections and Items for spatio-temporal discovery
+* A lightweight catalog service exposing harvested metadata via REST APIs.
+* Dockerized deployment and comprehensive documentation with examples.
+
+### Ideal Candidate
+
+Experience with Python or JavaScript and REST API development.
+Familiarity with OGC SensorThings API, geospatial data, or IoT platforms.
+Interest in metadata standards (DCAT, STAC, JSON-LD).
+Basic knowledge of Docker and web services is a plus.
+Motivation to work on open-source software for environmental and climate-related applications.
+
+### Why This Matters?
+
+Environmental and IoT data are essential for addressing challenges such as climate change, risk management, and smart infrastructure, yet they often remain difficult to discover across institutional boundaries.
+By connecting istSOS4things to Data Space catalogs and STAC ecosystems, this project improves the visibility and reuse of sensor data while preserving organizational autonomy.
+
+The resulting connector supports the principles of open standards, interoperability, and data sovereignty, and provides a practical, incremental step toward fully operational data spaces for environmental and geospatial data.
+
+
+---------
+
 ## Ideas 1: Grafana Data Source Plugin for istSOS4
 Large size project - duration 350 hrs
 
